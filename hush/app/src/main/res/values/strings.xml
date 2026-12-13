@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Hush</string>
+    <string name="app_tagline">Hibernation companion</string>
+
+    <string name="notif_channel_service">Hibernation engine</string>
+    <string name="notif_channel_events">Hibernation events</string>
+    <string name="notif_service_title">Hush is watching</string>
+    <string name="notif_service_text">%1$d apps protected · server %2$s</string>
+    <string name="notif_service_offline">Server offline · tap to connect</string>
+    <string name="notif_event_hibernated">%1$s hibernated</string>
+    <string name="notif_event_stopped">%1$s force-stopped</string>
+
+    <string name="server_starting">Starting server…</string>
+    <string name="server_online">Online</string>
+    <string name="server_offline">Offline</string>
+    <string name="server_mode_root">Root</string>
+    <string name="server_mode_adb">ADB shell</string>
+    <string name="server_mode_unknown">Unknown</string>
+
+    <string name="action_start_server">Start server</string>
+    <string name="action_restart_server">Restart server</string>
+    <string name="action_copy_command">Copy command</string>
+    <string name="action_copy_logs">Copy diagnostics</string>
+    <string name="action_hibernate_now">Hibernate now</string>
+    <string name="action_restore_all">Restore all</string>
+    <string name="action_open_governor">Open CoreGovernor</string>
+    <string name="action_open_app">Open app</string>
+    <string name="action_app_info">App info</string>
+    <string name="action_force_stop">Force-stop</string>
+    <string name="action_app_ops">App ops</string>
+    <string name="action_copy_package">Copy package name</string>
+    <string name="action_select">Select</string>
+    <string name="action_clear">Clear</string>
+
+    <string name="perm_usage_title">Usage access is off</string>
+    <string name="perm_usage_text">Grant usage access to show when apps were last used.</string>
+    <string name="perm_usage_grant">Grant</string>
+
+    <string name="setup_title">Bring the engine online</string>
+    <string name="setup_root">The server runs as root. CoreGovernor already has root, so this is the fastest path.</string>
+    <string name="setup_adb">No root? Start the engine once over ADB after each reboot.</string>
+    <string name="setup_adb_steps">1. Enable Developer options → USB debugging.\n2. Connect USB or pair wireless debugging.\n3. Run the command below from a PC.\n4. Return here; Hush connects automatically.</string>
+</resources>

@@ -1,0 +1,54 @@
+# NOTICE
+
+## Brevent
+
+Hush is an independent application inspired by and derived in part from
+Brevent 2.4.11.
+
+- Brevent: https://github.com/liangyuteng00/Brevent
+- Copyright (C) Liu DongMiao and Brevent contributors
+- Code license: WTFPL v2, with parts (SimpleAdb, SimpleSu) under MIT
+
+Brevent's license permits modification, but asks that modified builds change the
+app name and package name. Hush therefore:
+
+- uses the name **Hush** and the package `com.margycode.hush`;
+- ships its own launcher icon, theme and strings — none of Brevent's artwork or
+  logo is reused (Brevent's logo is under a separate commercial license);
+- replaces Brevent's Parcel/gzip socket protocol with its own authenticated
+  JSON-lines protocol;
+- implements hibernation through public shell commands only.
+
+No Brevent source file is copied verbatim; the hibernation concepts, the
+standby/force-stop escalation model and the out-of-process `app_process` server
+approach follow Brevent's published design.
+
+## MIT portions
+
+Where Brevent's MIT-licensed portions (SimpleAdb, SimpleSu) influenced the
+root/ADB launch helpers, the following applies:
+
+```
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+```
+
+## AndroidX / Compose
+
+AndroidX, Jetpack Compose and Material Components are Apache License 2.0,
+Copyright The Android Open Source Project.

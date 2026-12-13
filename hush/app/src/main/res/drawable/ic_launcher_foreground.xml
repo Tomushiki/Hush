@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Crescent: the quiet moon. -->
+    <path
+        android:fillColor="#7FE7DC"
+        android:pathData="M60,24 A30,30 0 1,0 60,84 A24,24 0 1,1 60,24 Z" />
+    <!-- Sleeping spark. -->
+    <path
+        android:fillColor="#B8FFF7"
+        android:pathData="M72,34 m-3.5,0 a3.5,3.5 0 1,0 7,0 a3.5,3.5 0 1,0 -7,0" />
+    <path
+        android:fillColor="#5AC8BD"
+        android:pathData="M79,47 m-2.2,0 a2.2,2.2 0 1,0 4.4,0 a2.2,2.2 0 1,0 -4.4,0" />
+</vector>
